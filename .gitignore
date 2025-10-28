@@ -1,0 +1,11 @@
+# Byte-compiled / cache
+__pycache__/
+*.pyc
+
+# Data outputs
+rewards.csv
+
+# OS files
+*.DS_Store
+Thumbs.db
+
